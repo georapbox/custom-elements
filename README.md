@@ -8,10 +8,6 @@ A list of my Custom Elements (Web Components) and some useful links with related
 A custom HTML element for displaying dismissible alerts and toast notifications.  
 [repository](https://github.com/georapbox/alert-element) • [npm](https://www.npmjs.com/package/@georapbox/alert-element) • [demo](https://georapbox.github.io/alert-element/)
 
-### &lt;a-tab-group&gt;
-A custom element to create a group of tabs and tab panels.  
-[repository](https://github.com/georapbox/a-tab-group) • [npm](https://www.npmjs.com/package/@georapbox/a-tab-group) • [demo](https://georapbox.github.io/a-tab-group/)
-
 ### &lt;capture-photo&gt;
 A custom element to capture a photo in the browser implementing the `MediaDevices.getUserMedia()` of the MediaDevices interface.  
 [repository](https://github.com/georapbox/capture-photo-element) • [npm](https://www.npmjs.com/package/@georapbox/capture-photo-element) • [demo](https://georapbox.github.io/capture-photo-element/)
@@ -55,6 +51,10 @@ A custom element that scrolls to the top of the page using the IntersectionObser
 ### &lt;skeleton-placeholder&gt;
 A custom element that acts as a placeholder to indicate that some content will eventually be rendered.  
 [repository](https://github.com/georapbox/skeleton-placeholder-element) • [npm](https://www.npmjs.com/package/@georapbox/skeleton-placeholder-element) • [demo](https://georapbox.github.io/skeleton-placeholder-element/)
+
+### &lt;tab-group&gt;
+A set of custom elements for creating tabbed interfaces.  
+[repository](https://github.com/georapbox/tab-group) • [npm](https://www.npmjs.com/package/@georapbox/tab-group) • [demo](https://georapbox.github.io/tab-group/)
 
 ### &lt;theme-switcher&gt;
 A custom element for switching between light, dark, and system color themes.  
