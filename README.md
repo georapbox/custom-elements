@@ -1,28 +1,30 @@
 # Custom Elements
 
-A collection of my custom elements (Web Components) and useful resources for working with Web Components.
+A collection of my custom elements (Web Components) and related resources.
 
 ## Components
 
-| Component | Description | Links |
-| --------- | ----------- | ----- |
-| [alert-element](https://github.com/georapbox/alert-element) | Dismissible alerts and toast notifications. | [npm](https://www.npmjs.com/package/@georapbox/alert-element) · [demo](https://georapbox.github.io/alert-element/) |
-| [capture-photo](https://github.com/georapbox/capture-photo-element) | Capture photos in the browser using the MediaDevices API. | [npm](https://www.npmjs.com/package/@georapbox/capture-photo-element) · [demo](https://georapbox.github.io/capture-photo-element/) |
-| [clipboard-copy](https://github.com/georapbox/clipboard-copy-element) | Copy text content or input values to the clipboard using the Clipboard API. | [npm](https://www.npmjs.com/package/@georapbox/clipboard-copy-element) · [demo](https://georapbox.github.io/clipboard-copy-element/) |
-| [eye-dropper](https://github.com/georapbox/eye-dropper-element) | Select colors from the screen using the EyeDropper API. | [npm](https://www.npmjs.com/package/@georapbox/eye-dropper-element) · [demo](https://georapbox.github.io/eye-dropper-element/) |
-| [files-dropzone](https://github.com/georapbox/files-dropzone-element) | A drag-and-drop zone for files. | [npm](https://www.npmjs.com/package/@georapbox/files-dropzone-element) · [demo](https://georapbox.github.io/files-dropzone-element/) |
-| [lorem-ipsum](https://github.com/georapbox/lorem-ipsum-element) | Generate "Lorem Ipsum" placeholder text. | [npm](https://www.npmjs.com/package/@georapbox/lorem-ipsum-element) · [demo](https://georapbox.github.io/lorem-ipsum-element/) |
-| [modal-element](https://github.com/georapbox/modal-element) | A modal built on the native `<dialog>` element. | [npm](https://www.npmjs.com/package/@georapbox/modal-element) · [demo](https://georapbox.github.io/modal-element/) |
-| [mutation-observer](https://github.com/georapbox/mutation-observer-element) | A declarative interface to the MutationObserver API. | [npm](https://www.npmjs.com/package/@georapbox/mutation-observer-element) · [demo](https://georapbox.github.io/mutation-observer-element/) |
-| [picture-in-picture](https://github.com/georapbox/picture-in-picture-element) | A declarative interface to the Picture-in-Picture API. | [npm](https://www.npmjs.com/package/@georapbox/picture-in-picture-element) · [demo](https://georapbox.github.io/picture-in-picture-element/) |
-| [resize-observer](https://github.com/georapbox/resize-observer-element) | A declarative interface to the ResizeObserver API. | [npm](https://www.npmjs.com/package/@georapbox/resize-observer-element) · [demo](https://georapbox.github.io/resize-observer-element/) |
-| [scroll-top](https://github.com/georapbox/scroll-top-element) | Scroll to the top of the page using the IntersectionObserver API. | [npm](https://www.npmjs.com/package/@georapbox/scroll-top-element) · [demo](https://georapbox.github.io/scroll-top-element/) |
-| [skeleton-placeholder](https://github.com/georapbox/skeleton-placeholder-element) | A visual placeholder for content that is yet to be rendered. | [npm](https://www.npmjs.com/package/@georapbox/skeleton-placeholder-element) · [demo](https://georapbox.github.io/skeleton-placeholder-element/) |
-| [tab-group](https://github.com/georapbox/tab-group) | A set of custom elements for creating tabbed interfaces. | [npm](https://www.npmjs.com/package/@georapbox/tab-group) · [demo](https://georapbox.github.io/tab-group/) |
-| [theme-switcher](https://github.com/georapbox/theme-switcher) | Switch between light, dark, and system color themes. | [npm](https://www.npmjs.com/package/@georapbox/theme-switcher) · [demo](https://georapbox.github.io/theme-switcher/) |
-| [theme-toggle](https://github.com/georapbox/theme-toggle) | Toggle between light and dark color themes, following the system preference by default. | [npm](https://www.npmjs.com/package/@georapbox/theme-toggle) · [demo](https://georapbox.github.io/theme-toggle/) |
-| [validated-form](https://github.com/georapbox/validated-form) | Enhance native HTML form validation with accessible inline error messages. | [npm](https://www.npmjs.com/package/@georapbox/validated-form) · [demo](https://georapbox.github.io/validated-form/) |
-| [web-share](https://github.com/georapbox/web-share-element) | Share user-defined data using the Web Share API. | [npm](https://www.npmjs.com/package/@georapbox/web-share-element) · [demo](https://georapbox.github.io/web-share-element/) |
+Each repository includes documentation, installation instructions and a live demo.
+
+| Component | Description |
+| --------- | ----------- |
+| [alert-element](https://github.com/georapbox/alert-element) | Dismissible alerts and toast notifications. |
+| [capture-photo](https://github.com/georapbox/capture-photo-element) | Capture photos in the browser using the MediaDevices API. |
+| [clipboard-copy](https://github.com/georapbox/clipboard-copy-element) | Copy text content or input values to the clipboard using the Clipboard API. |
+| [eye-dropper](https://github.com/georapbox/eye-dropper-element) | Select colors from the screen using the EyeDropper API. |
+| [files-dropzone](https://github.com/georapbox/files-dropzone-element) | A drag-and-drop zone for files. |
+| [lorem-ipsum](https://github.com/georapbox/lorem-ipsum-element) | Generate "Lorem Ipsum" placeholder text. |
+| [modal-element](https://github.com/georapbox/modal-element) | A modal built on the native `<dialog>` element. |
+| [mutation-observer](https://github.com/georapbox/mutation-observer-element) | A declarative interface to the MutationObserver API. |
+| [picture-in-picture](https://github.com/georapbox/picture-in-picture-element) | A declarative interface to the Picture-in-Picture API. |
+| [resize-observer](https://github.com/georapbox/resize-observer-element) | A declarative interface to the ResizeObserver API. |
+| [scroll-top](https://github.com/georapbox/scroll-top-element) | Scroll to the top of the page using the IntersectionObserver API. |
+| [skeleton-placeholder](https://github.com/georapbox/skeleton-placeholder-element) | A visual placeholder for content that is yet to be rendered. |
+| [tab-group](https://github.com/georapbox/tab-group) | A set of custom elements for creating tabbed interfaces. |
+| [theme-switcher](https://github.com/georapbox/theme-switcher) | Switch between light, dark, and system color themes. |
+| [theme-toggle](https://github.com/georapbox/theme-toggle) | Toggle between light and dark color themes, following the system preference by default. |
+| [validated-form](https://github.com/georapbox/validated-form) | Enhance native HTML form validation with accessible inline error messages. |
+| [web-share](https://github.com/georapbox/web-share-element) | Share user-defined data using the Web Share API. |
 
 ## Learning resources
 
